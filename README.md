@@ -48,7 +48,7 @@ A secure, multi-user Discord utility bot for Genshin Impact players to keep trac
 
 ## Recent Contributions
 
-- [Sensha-Zenshin/Type-To-Launch](https://github.com/Sensha-Zenshin/Type-To-Launch) (`today`)
+- [Sensha-Zenshin/Type-To-Launch](https://github.com/Sensha-Zenshin/Type-To-Launch) (`1 day ago`)
 - [randomchaffee/lead-ai](https://github.com/randomchaffee/lead-ai) (`2 weeks ago`)
 - [randomchaffee/resinly](https://github.com/randomchaffee/resinly) - Resinly is a Discord bot for tracking resin in Genshin Impact. (`1 month ago`)
 - [randomchaffee/gogenshin](https://github.com/randomchaffee/gogenshin) - A discord bot, written in Go (`1 month ago`)
